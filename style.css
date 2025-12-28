@@ -1,0 +1,107 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+}
+body {
+  height: 100vh;
+  background: linear-gradient(
+    270deg,
+    #ff7675,
+    #74b9ff,
+    #ce6a0c,
+    #fd79a8,
+    #ffeaa7,
+    rgb(127, 180, 2),
+    orange,
+    #a29bfe,
+    rgb(63, 4, 60)
+  );
+  background-size: 600% 600%;
+  animation: gradientBG 10s linear infinite;
+}
+
+@keyframes gradientBG {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+}
+section {
+  width: 500px;
+  height: 310px;
+  animation: doiMau 5s infinite alternate;
+}
+
+@keyframes doiMau {
+  from {
+    background-color: rgb(165, 161, 162);
+  }
+  to {
+    background-color: rgb(202, 214, 231);
+  }
+}
+p strong {
+  color: rgb(0, 0, 0);
+  font-size: 20px;
+}
+p {
+  font-size: 18px;
+}
+button {
+  background-color: rgb(133, 116, 116);
+  border: none;
+  padding: 5px 5px;
+  cursor: pointer;
+  font-size: 16px;
+  border-radius: 5px;
+  transition: background-color 0.3s;
+}
+/* Smaller, centered "Quay về trang chủ" button */
+.back-to-home {
+  display: block; /* put on its own line */
+  margin: 10px auto; /* center horizontally */
+  padding: 4px 8px; /* slightly smaller padding */
+  font-size: 12px; /* smaller text */
+  background-color: rgb(25, 218, 67);
+  color: white;
+  border-radius: 4px;
+}
+.back-to-home:hover {
+  background-color: rgb(245, 7, 7);
+}
+.tv {
+  display: inline-block;
+  margin: 5px;
+  padding: 5px 10px;
+  background-color: rgb(4, 116, 190);
+  border-radius: 5px;
+  color: rgb(184, 7, 31);
+  text-decoration: none;
+  transition: 0.3s;
+  font-size: medium;
+}
+marquee {
+  font-size: 3em;
+  background-color: rgb(12, 9, 9);
+  margin: 0;
+}
+h1 {
+  text-align: center;
+  color: rgb(100, 187, 245);
+  font-size: 2em;
+  text-transform: uppercase;
+  margin: 0px;
+}
+nav {
+  background-color: rgb(200, 195, 195);
+  padding: 10px;
+  font-size: 12%;
+}
+hr {
+  margin: 0;
+  border: 0;
+}
